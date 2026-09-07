@@ -1,4 +1,4 @@
-# Task Manager
+# Task Manager Web Application
 
 A full-stack task management web application built with the MERN stack (MongoDB, Express, React, Node.js). Supports creating, updating, and deleting tasks, with secure JWT-based user authentication.
 
